@@ -18,7 +18,7 @@
   - [Algorithm for file updates in Python](https://github.com/petermancina/PythonFileUpdatesAlgo)
 - <b>SIEM Dashboards</b>
   - [Elastic VPN Connections Dashboard](https://github.com/petermancina/SIEMElastic)
-- <b>Vulnerability Assessments</b>
+- <b>Home Lab Vulnerability Assessments</b>
   - [Vulnerability Assessment Report for Kioptrix_3 Linux VM](https://github.com/petermancina/VulnReportKioptrix3)
 
 <h2>🎬 My Loom Network Configuration and Network Security Videos</h2>
