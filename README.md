@@ -3,7 +3,7 @@
 <h2>🧭 Incident Response Walk-throughs</h2>
 
 - <b>Cloud Security Incident Response</b>
-  - [Incident Response to a Data Breach on Google Cloud Platform (GPC)](https://github.com/petermancina/CloudGPCCymbal)
+  - [Incident Response to a Data Breach on Google Cloud Platform (GCP)](https://github.com/petermancina/CloudGCPCymbal)
 - <b>AI Security Investigations</b>
   - [Investigating a malicious AI model pickle file with Python's pickletools](https://github.com/petermancina/AIPickleInvestigation)
   - [Investigating AI dependency confusion attacks (malicious package attacks)](https://github.com/petermancina/AIDependencyConfusion)
