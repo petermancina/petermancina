@@ -15,7 +15,7 @@
 <h2>🛡️ Cybersecurity Projects</h2>
 
 - <b>AI Projects</b>
-  - [Map of AI RAG Security Controls to Prevent Common Attack Patterns](https://petermancina.github.io/AIRAGControlsMap/)
+  - [Mapping Security Controls for Retrieval Augmented Generation (RAG) AI Stacks](https://petermancina.github.io/AIRAGControlsMap/)
 - <b>Python Projects</b>
   - [Algorithm for file updates in Python](https://github.com/petermancina/PythonFileUpdatesAlgo)
 - <b>SIEM Dashboards</b>
