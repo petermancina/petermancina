@@ -47,6 +47,10 @@
 - [Connecting to a Web Server](https://www.loom.com/share/1251b64108bf43469fe120a9ce01f87f)
 - [Configuring a Wireless Router and Clients](https://www.loom.com/share/f3cd34bf76524b97995aedcc8165f5fa)
 
+<h2>Other Resources for Cybersecurity Students</h2>
+
+- [A List of Cybersecurity and Hacking Films, TV, and Documentaries](https://petermancina.github.io/CybersecurityTVandMovies/)
+
 <h2> 🔗 Connect with me on LinkedIn!</h2>
 
 [<img align="left" alt="PeterMancina | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
