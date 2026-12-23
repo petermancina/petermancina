@@ -10,6 +10,8 @@
   - [Elastic VPN Connections Dashboard](https://github.com/petermancina/SIEMElastic)
 - <b>Home Lab Vulnerability Assessments</b>
   - [Vulnerability Assessment Report for Kioptrix_3 Linux VM](https://github.com/petermancina/VulnReportKioptrix3)
+- <b>Other Projects</b>
+  - [Cybersecurity Movies, TV, and Documentaries List](https://petermancina.github.io/CybersecurityTVandMovies/)
 
 <h2>🧭 Incident Response Walk-throughs</h2>
 
@@ -46,10 +48,6 @@
 - [Configuring DHCP on a Wireless Router](https://www.loom.com/share/e6d6518e34c84922ae5090e70ffaf4a6)
 - [Connecting to a Web Server](https://www.loom.com/share/1251b64108bf43469fe120a9ce01f87f)
 - [Configuring a Wireless Router and Clients](https://www.loom.com/share/f3cd34bf76524b97995aedcc8165f5fa)
-
-<h2>Other Resources for Cybersecurity Students</h2>
-
-- [A List of Cybersecurity and Hacking Films, TV, and Documentaries](https://petermancina.github.io/CybersecurityTVandMovies/)
 
 <h2> 🔗 Connect with me on LinkedIn!</h2>
 
